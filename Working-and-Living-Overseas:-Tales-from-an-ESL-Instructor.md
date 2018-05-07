@@ -1,5 +1,3 @@
-Working and Living Overseas: Tales from an ESL Instructor
-
 Do you love travel, culture, language, and meeting people? A career in ESL instruction might be just what you’ve been looking for!
 
 If you’ve found yourself a recent university graduate unsure exactly where to be and what to do, this might be it. If you’re staring at your fabric cubicle walls and the yellow post-it-notes reminding you to complete that never-ending spreadsheet, this might be it. Or perhaps you’re listening to George Harrison’s last album and the line “If you don’t know where you’re going, then any road will take you there” has struck more than a chord in your soul, this really might be it. 
